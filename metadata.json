@@ -1,0 +1,9 @@
+{
+  "name": "Inter College Meet Management System",
+  "description": "A comprehensive system for managing inter-college meets with role-based access for Admin, Manager, Judge, Organizer, College, and Students.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
